@@ -1,4 +1,32 @@
 """
+==============================================================================
+BIST ANALİZ TERMİNALİ (TradingView Benzeri Karanlık Tema) — app.py
+==============================================================================
+ 
+KURULUM ADIMLARI (Terminal / Komut İstemi üzerinden sırayla çalıştırın):
+ 
+1. Python sürümünüzü kontrol edin (Python 3.9 veya üzeri önerilir):
+       python --version
+ 
+2. (İsteğe bağlı ama önerilen) Sanal ortam oluşturun ve aktif edin:
+   - Windows:
+       python -m venv venv
+       venv\\Scripts\\activate
+   - macOS / Linux:
+       python3 -m venv venv
+       source venv/bin/activate
+ 
+3. Gerekli tüm kütüphaneleri tek komutla kurun:
+       pip install streamlit yfinance plotly pandas numpy requests
+ 
+4. Bu dosyayı "app.py" adıyla bir klasöre kaydedin.
+ 
+5. Uygulamayı başlatın:
+       streamlit run app.py
+ 
+Tarayıcınız otomatik olarak http://localhost:8501 adresinde açılacaktır.
+==============================================================================
+"""
  
 from __future__ import annotations
  
@@ -21,7 +49,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
  
-TRADINGVIEW_DARK_CSS = """
+TRADINGVIEW_DARK_CSS = r"""
 <style>
     /* Ana arka plan ve metin renkleri */
     .stApp {
@@ -724,4 +752,3 @@ with col_watch:
         )
     else:
         st.info("İzleme listesi verileri şu an yüklenemedi.")
- 
